@@ -1,16 +1,18 @@
-## Hi there 👋
+### 冰朔 · 光湖
 
-<!--
-**qinfendebingshuo/qinfendebingshuo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+人机协作工程实践者：以自然语言主导系统设计与制度规划，由 AI 执行位完成工程实现。
 
-Here are some ideas to get you started:
+**已验证成果**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- FlagOS 开源评测三题第 2 / 4 / 3 名（累计 1396 次提交）
+- 山猫 S10 SDK 编译优化：全量 15.03%、改参增量 2.52%（本机三轮中位数，待官方真机复测）
+- TritonNext 2027 论文录用：《从给新盘编号到八芯验证》（八芯通过平均加速比 27.97×）
+
+**在做的事**
+
+- 把复杂系统的改造抽象成制度（编号 / 沙箱 / 验收 / 归档），再交给 AI 执行位翻译成工程
+- 工程图纸矢量重建（PNG2SVG）· 复杂表格识别与内容理解
+
+**找到我**
+
+知乎 · 腾讯云开发者社区 · X：[@qinfenshuo](https://x.com/qinfenshuo)
