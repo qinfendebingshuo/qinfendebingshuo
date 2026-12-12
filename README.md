@@ -1,18 +1,24 @@
 ### 冰朔 · 光湖
 
-人机协作工程实践者：以自然语言主导系统设计与制度规划，由 AI 执行位完成工程实现。
+把复杂系统的改造拆成制度（编号、沙箱、验收、归档），再让 AI 执行位翻译成工程。这里放能用的东西，不放奖状。
 
-**已验证成果**
+**仓库**
 
-- FlagOS 开源评测三题第 2 / 4 / 3 名（累计 1396 次提交）
-- 山猫 S10 SDK 编译优化：全量 15.03%、改参增量 2.52%（本机三轮中位数，待官方真机复测）
-- TritonNext 2027 论文录用：《从给新盘编号到八芯验证》（八芯通过平均加速比 27.97×）
+| 仓库 | 能用来干什么 |
+|---|---|
+| [s10-sdk-bounty-repro-v2](https://github.com/qinfendebingshuo/s10-sdk-bounty-repro-v2) | 山猫 S10 SDK 构建优化：同机对照数据、一键复现脚本、完整证据包（ARM64 Linux / Docker） |
+| [s10-sdk-bounty-repro](https://github.com/qinfendebingshuo/s10-sdk-bounty-repro) | 同题首版存档：机载 C 绑定配方与构建证据 |
+| [hololake-history](https://github.com/qinfendebingshuo/hololake-history) | 光湖语言世界 · 公开历史档案 |
 
 **在做的事**
 
-- 把复杂系统的改造抽象成制度（编号 / 沙箱 / 验收 / 归档），再交给 AI 执行位翻译成工程
-- 工程图纸矢量重建（PNG2SVG）· 复杂表格识别与内容理解
+1. 缩短机器人 SDK 的构建时间：干净全量构建压到原版的 10.88%，改一个控制参数不必重编整个程序
+2. 工程图纸矢量重建：扫描图纸 → 可编辑 SVG
+3. 复杂表格识别与内容理解
 
-**找到我**
+**方法**
 
-知乎 · 腾讯云开发者社区 · X：[@qinfenshuo](https://x.com/qinfenshuo)
+- 每轮改动回同一套对照实测，快慢以数据为准，不以故事为准
+- 回执全部落档，第三方可逐字节复核
+
+**联系**：知乎 · 腾讯云开发者社区 · X [@qinfenshuo](https://x.com/qinfenshuo)
